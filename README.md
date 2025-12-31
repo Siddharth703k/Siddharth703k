@@ -5,7 +5,7 @@
 ## 🧩 LeetCode Stats
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Siddharth703k?theme=dark&font=Karma&ext=heatmap" />
+  <img src="https://leetcard.jacoblin.cool/Sidd_tri?theme=dark&font=Karma&ext=heatmap" />
 </p>
 
 ## 🧰 My Toolbox
